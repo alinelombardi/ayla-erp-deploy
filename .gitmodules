@@ -1,0 +1,8 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/alinelombardi/financeiro-back.git
+	branch = main
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/alinelombardi/financeiro_front.git
+	branch = main

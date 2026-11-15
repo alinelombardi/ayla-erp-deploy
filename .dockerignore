@@ -1,0 +1,7 @@
+**/.git
+**/node_modules
+**/dist
+backend/.env
+backend/.env.example
+frontend/.env
+frontend/.env.example
