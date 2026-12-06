@@ -4,10 +4,22 @@ Repositório só de empacotamento: não tem código próprio, referencia (via gi
 submodule) os dois repositórios reais do ERP e builda os dois juntos numa
 imagem Docker só, que serve o front e a API pelo mesmo endereço.
 
-- `backend/` → submódulo de [financeiro-back](https://github.com/alinelombardi/financeiro-back) (branch `main`)
-- `frontend/` → submódulo de [financeiro_front](https://github.com/alinelombardi/financeiro_front) (branch `main`)
+- `backend/` → submódulo de [financeiro-back](https://github.com/alinelombardi/financeiro-back) (branch `v2-saas`)
+- `frontend/` → submódulo de [financeiro_front](https://github.com/alinelombardi/financeiro_front) (branch `v2-saas`)
 
-## Atualizar pra última versão antes de buildar
+## Recuperar as versões fixadas neste pacote
+
+```sh
+git submodule update --init --recursive
+```
+
+Este comando recupera os commits exatos de frontend e backend registrados no
+pacote. Não publica o ERP nem altera o banco de dados.
+
+## Atualizar explicitamente os submódulos antes de buildar
+
+A atualização abaixo acompanha a branch `v2-saas`. Revise as novas referências
+e registre o commit do pacote antes de usá-lo em uma publicação.
 
 ```sh
 git submodule update --remote

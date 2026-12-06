@@ -5,3 +5,13 @@ backend/.env
 backend/.env.example
 frontend/.env
 frontend/.env.example
+
+# Arquivos privados nunca entram no contexto da imagem.
+**/.env*
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*serviceAccount*.json
+**/*credentials*.json
+**/.local
+**/*.log
